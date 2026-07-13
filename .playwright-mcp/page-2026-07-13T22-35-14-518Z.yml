@@ -1,0 +1,88 @@
+- generic [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e5]:
+      - heading "React Component Generator" [level=1] [ref=e7]
+      - generic [ref=e9]:
+        - generic [ref=e54]:
+          - generic [ref=e55]: Create a simple button component
+          - generic [ref=e94]:
+            - paragraph [ref=e96]: This is a static response. You can place an Anthropic API key in the .env file to use the Anthropic API for component generation. Let me create an App.jsx file to display the component.
+            - generic [ref=e97]: str_replace_editor
+            - separator [ref=e100]
+            - paragraph [ref=e102]: I'll create a Counter component for you.
+            - generic [ref=e103]: str_replace_editor
+            - separator [ref=e106]
+            - paragraph [ref=e108]: Now let me enhance the component with better styling.
+            - generic [ref=e109]: str_replace_editor
+            - separator [ref=e112]
+            - generic [ref=e113]:
+              - paragraph [ref=e114]: "Perfect! I've created:"
+              - list [ref=e115]:
+                - listitem [ref=e116]:
+                  - strong [ref=e117]: Counter.jsx
+                  - text: "- A fully-featured counter component"
+                - listitem [ref=e118]:
+                  - strong [ref=e119]: App.jsx
+                  - text: "- The main app file that displays the component"
+              - paragraph [ref=e120]: The component is now ready to use. You can see the preview on the right side of the screen.
+        - generic [ref=e20]:
+          - textbox "Describe the React component you want to create..." [ref=e21]
+          - button [disabled] [ref=e22]
+    - separator [ref=e26]
+    - generic [ref=e28]:
+      - generic [ref=e29]:
+        - tablist [ref=e31]:
+          - tab "Preview" [ref=e32]
+          - tab "Code" [active] [selected] [ref=e33]
+        - generic [ref=e34]:
+          - button "Sign In" [ref=e35]
+          - button "Sign Up" [ref=e36]
+      - generic [ref=e121]:
+        - generic [ref=e127]:
+          - generic [ref=e128]:
+            - generic [ref=e129] [cursor=pointer]: components
+            - generic [ref=e135]: Counter.jsx
+          - generic [ref=e144]: App.jsx
+        - separator [ref=e152]
+        - code [ref=e157]:
+          - generic [ref=e158]:
+            - generic [ref=e160]:
+              - generic [ref=e161]: "1"
+              - generic [ref=e164]: "2"
+              - generic [ref=e166]:
+                - generic [ref=e167] [cursor=pointer]: 
+                - generic [ref=e168]: "3"
+              - generic [ref=e169]:
+                - generic [ref=e170] [cursor=pointer]: 
+                - generic [ref=e171]: "4"
+              - generic [ref=e172]:
+                - generic [ref=e173] [cursor=pointer]: 
+                - generic [ref=e174]: "5"
+              - generic [ref=e175]:
+                - generic [ref=e176] [cursor=pointer]: 
+                - generic [ref=e177]: "6"
+              - generic [ref=e178]: "7"
+              - generic [ref=e180]: "8"
+              - generic [ref=e182]: "9"
+              - generic [ref=e184]: "10"
+              - generic [ref=e186]: "11"
+            - generic [ref=e217]:
+              - generic [ref=e218]: import Counter from '@/components/Counter';
+              - generic [ref=e221]: "export default function App() {"
+              - generic [ref=e223]: return (
+              - generic [ref=e225]: <div className="min-h-screen bg-gray-100 flex items-center justify-center p-8">
+              - generic [ref=e227]: <div className="w-full max-w-md">
+              - generic [ref=e229]: <Counter />
+              - generic [ref=e231]: </div>
+              - generic [ref=e233]: </div>
+              - generic [ref=e235]: );
+              - generic [ref=e237]: "}"
+            - textbox "Editor content" [ref=e240]
+            - generic:
+              - generic:
+                - generic:
+                  - list
+  - alert [ref=e48]
+  - generic [ref=e241]:
+    - alert
+    - alert
